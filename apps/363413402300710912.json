@@ -23,6 +23,11 @@
         },
         {
             "is_launcher": false,
+            "name": "eve online.app",
+            "os": "darwin"
+        },
+        {
+            "is_launcher": false,
             "name": "exefile.exe",
             "os": "win32"
         }
@@ -33,7 +38,7 @@
     "name": "EVE Online",
     "overlay": false,
     "overlay_compatibility_hook": false,
-    "overlay_methods": null,
+    "overlay_methods": 0,
     "overlay_warn": false,
     "themes": [
         "Action",
@@ -43,12 +48,12 @@
     ],
     "third_party_skus": [
         {
-            "distributor": "steam",
-            "id": "8500"
-        },
-        {
             "distributor": "epic",
             "id": "DE554CFF12704DB4A900032BBD194D7E"
+        },
+        {
+            "distributor": "steam",
+            "id": "8500"
         }
     ]
 }
