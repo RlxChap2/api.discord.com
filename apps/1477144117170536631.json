@@ -1,5 +1,17 @@
 {
     "aliases": [],
+    "content_classification": {
+        "agency_ratings": {
+            "apple": {
+                "descriptors": [],
+                "rating": 5
+            },
+            "esrb": {
+                "descriptors": [],
+                "rating": 3
+            }
+        }
+    },
     "cover_image_hash": "78d10c179c5be8b6fbbfc60b5c4c8cf2",
     "executables": [],
     "hook": true,
@@ -14,6 +26,10 @@
         "Action"
     ],
     "third_party_skus": [
+        {
+            "distributor": "google_play",
+            "id": "com.BASEDKICK.HYPNOSYNC"
+        },
         {
             "distributor": "steam",
             "id": "2986590"
