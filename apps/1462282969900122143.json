@@ -35,7 +35,7 @@
     "name": "Silver Palace",
     "overlay": false,
     "overlay_compatibility_hook": false,
-    "overlay_methods": null,
+    "overlay_methods": 0,
     "overlay_warn": false,
     "themes": [
         "Action",
@@ -45,12 +45,12 @@
     ],
     "third_party_skus": [
         {
-            "distributor": "google_play",
-            "id": "com.elementagames.silverpalace.google"
-        },
-        {
             "distributor": "epic",
             "id": "4D49AFDE9C7542FBB755B3747005BCDC"
+        },
+        {
+            "distributor": "google_play",
+            "id": "com.elementagames.silverpalace.google"
         }
     ]
 }
