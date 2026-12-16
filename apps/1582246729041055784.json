@@ -1,15 +1,49 @@
 {
     "aliases": [],
+    "content_classification": {
+        "agency_ratings": {
+            "esrb": {
+                "descriptors": [
+                    3,
+                    10,
+                    18,
+                    21
+                ],
+                "rating": 4
+            },
+            "pegi": {
+                "descriptors": [],
+                "rating": 5
+            }
+        }
+    },
     "cover_image_hash": null,
     "executables": [],
     "hook": true,
     "icon_hash": null,
     "id": "1582246729041055784",
-    "name": "BioShock 2: Legacy Edition",
+    "name": "BioShock 2 Remastered",
     "overlay": false,
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
-    "third_party_skus": []
+    "themes": [
+        "Action",
+        "Horror",
+        "Science fiction"
+    ],
+    "third_party_skus": [
+        {
+            "distributor": "steam",
+            "id": "409720"
+        },
+        {
+            "distributor": "xbox",
+            "id": "BP8T903FZL2X"
+        },
+        {
+            "distributor": "epic",
+            "id": "304724B675974566B1D7E23AF80A1F52"
+        }
+    ]
 }
