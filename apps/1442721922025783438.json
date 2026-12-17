@@ -23,7 +23,18 @@
         }
     },
     "cover_image_hash": "b3f1280cbf335db01ca5f39b2c473fed",
-    "executables": [],
+    "executables": [
+        {
+            "is_launcher": false,
+            "name": "ymirgl-win64-shipping.exe",
+            "os": "win32"
+        },
+        {
+            "is_launcher": false,
+            "name": "ymirsteam-win64-shipping.exe",
+            "os": "win32"
+        }
+    ],
     "hook": true,
     "icon_hash": "79a22e4596506ff03bb013895eca82b3",
     "id": "1442721922025783438",
@@ -39,12 +50,12 @@
     ],
     "third_party_skus": [
         {
-            "distributor": "google_play",
-            "id": "com.wemade.ymirglobal"
-        },
-        {
             "distributor": "steam",
             "id": "4172530"
+        },
+        {
+            "distributor": "google_play",
+            "id": "com.wemade.ymirglobal"
         }
     ]
 }
