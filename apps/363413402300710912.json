@@ -18,17 +18,17 @@
     "executables": [
         {
             "is_launcher": false,
-            "name": "exefile.exe",
-            "os": "win32"
-        },
-        {
-            "is_launcher": false,
             "name": "eve online.app",
             "os": "darwin"
         },
         {
             "is_launcher": true,
             "name": "evelauncher.exe",
+            "os": "win32"
+        },
+        {
+            "is_launcher": false,
+            "name": "exefile.exe",
             "os": "win32"
         }
     ],
@@ -48,12 +48,12 @@
     ],
     "third_party_skus": [
         {
-            "distributor": "steam",
-            "id": "8500"
-        },
-        {
             "distributor": "epic",
             "id": "DE554CFF12704DB4A900032BBD194D7E"
+        },
+        {
+            "distributor": "steam",
+            "id": "8500"
         }
     ]
 }
