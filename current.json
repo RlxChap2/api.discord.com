@@ -574001,8 +574001,8 @@
             "agency_ratings": {
                 "esrb": {
                     "descriptors": [
-                        26,
                         18,
+                        26,
                         3,
                         29
                     ],
@@ -892042,10 +892042,26 @@
         "themes": [],
         "third_party_skus": [
             {
+                "distributor": "google_play",
+                "id": "gg.hep.grid"
+            },
+            {
                 "distributor": "steam",
                 "id": "3463440"
             }
-        ]
+        ],
+        "content_classification": {
+            "agency_ratings": {
+                "apple": {
+                    "descriptors": [],
+                    "rating": 1
+                },
+                "esrb": {
+                    "descriptors": [],
+                    "rating": 1
+                }
+            }
+        }
     },
     {
         "aliases": [],
@@ -895561,7 +895577,28 @@
     {
         "aliases": [],
         "cover_image_hash": null,
-        "executables": [],
+        "executables": [
+            {
+                "is_launcher": false,
+                "name": "rlbeta.exe",
+                "os": "win32"
+            },
+            {
+                "is_launcher": true,
+                "name": "rlbeta_eac_eos.exe",
+                "os": "win32"
+            },
+            {
+                "is_launcher": true,
+                "name": "rlbetabootstrapper.exe",
+                "os": "win32"
+            },
+            {
+                "is_launcher": true,
+                "name": "rlbetalauncher.exe",
+                "os": "win32"
+            }
+        ],
         "hook": true,
         "icon_hash": "4bc305405a16dcbbf880a7cc85298c11",
         "id": "1583554024865661009",

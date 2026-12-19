@@ -1,5 +1,17 @@
 {
     "aliases": [],
+    "content_classification": {
+        "agency_ratings": {
+            "apple": {
+                "descriptors": [],
+                "rating": 1
+            },
+            "esrb": {
+                "descriptors": [],
+                "rating": 1
+            }
+        }
+    },
     "cover_image_hash": "36053744123a248fb7a3e4c403660158",
     "executables": [],
     "hook": true,
@@ -12,6 +24,10 @@
     "overlay_warn": false,
     "themes": [],
     "third_party_skus": [
+        {
+            "distributor": "google_play",
+            "id": "gg.hep.grid"
+        },
         {
             "distributor": "steam",
             "id": "3463440"
