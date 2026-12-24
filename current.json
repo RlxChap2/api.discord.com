@@ -6873,6 +6873,7 @@
     },
     {
         "aliases": [
+            "NieR:Automata",
             "NieR:Automata™"
         ],
         "cover_image_hash": "16c71846aa19e6948b75282f6bd04753",
@@ -6892,7 +6893,7 @@
         "icon_hash": "c4f1f98afe3450bd507ad887d99d8376",
         "id": "363425276300099584",
         "linked_applications": [],
-        "name": "NieR:Automata",
+        "name": "NieR: Automata",
         "overlay": false,
         "overlay_compatibility_hook": false,
         "overlay_methods": null,
@@ -20594,8 +20595,8 @@
                 "esrb": {
                     "descriptors": [
                         29,
-                        28,
-                        4
+                        4,
+                        28
                     ],
                     "rating": 3
                 }
@@ -68014,7 +68015,8 @@
             "Historical",
             "Horror",
             "Science fiction",
-            "Stealth"
+            "Stealth",
+            "Warfare"
         ],
         "third_party_skus": [
             {
@@ -91189,7 +91191,11 @@
         "content_classification": {
             "agency_ratings": {
                 "apple": {
-                    "descriptors": [],
+                    "descriptors": [
+                        1,
+                        29,
+                        30
+                    ],
                     "rating": 2
                 },
                 "esrb": {
@@ -97126,7 +97132,9 @@
         "overlay_compatibility_hook": false,
         "overlay_methods": null,
         "overlay_warn": false,
-        "themes": [],
+        "themes": [
+            "Comedy"
+        ],
         "third_party_skus": [
             {
                 "distributor": "google_play",
@@ -202679,7 +202687,9 @@
         "overlay_compatibility_hook": false,
         "overlay_methods": null,
         "overlay_warn": false,
-        "themes": [],
+        "themes": [
+            "Sandbox"
+        ],
         "third_party_skus": [
             {
                 "distributor": "epic",
@@ -230441,9 +230451,9 @@
                 "esrb": {
                     "descriptors": [
                         1,
-                        6,
+                        30,
                         38,
-                        30
+                        6
                     ],
                     "rating": 2
                 }
@@ -241637,15 +241647,20 @@
             {
                 "distributor": "steam",
                 "id": "1509650"
+            },
+            {
+                "distributor": "xbox",
+                "id": "9PKJ0WF7PTHH"
             }
         ],
         "content_classification": {
             "agency_ratings": {
                 "esrb": {
                     "descriptors": [
-                        1,
-                        42,
-                        35
+                        3,
+                        26,
+                        11,
+                        29
                     ],
                     "rating": 3
                 },
@@ -247260,6 +247275,10 @@
         ],
         "content_classification": {
             "agency_ratings": {
+                "apple": {
+                    "descriptors": [],
+                    "rating": 4
+                },
                 "esrb": {
                     "descriptors": [],
                     "rating": 1
@@ -266898,8 +266917,8 @@
             "agency_ratings": {
                 "esrb": {
                     "descriptors": [
-                        10,
                         26,
+                        10,
                         3
                     ],
                     "rating": 4
@@ -270159,8 +270178,11 @@
         "overlay_methods": null,
         "overlay_warn": false,
         "themes": [
+            "Drama",
+            "Fantasy",
             "Horror",
-            "Mystery"
+            "Mystery",
+            "Thriller"
         ],
         "third_party_skus": [
             {
@@ -285093,7 +285115,15 @@
                 "distributor": "steam",
                 "id": "515552"
             }
-        ]
+        ],
+        "content_classification": {
+            "agency_ratings": {
+                "pegi": {
+                    "descriptors": [],
+                    "rating": 1
+                }
+            }
+        }
     },
     {
         "aliases": [],
@@ -329564,7 +329594,9 @@
         "overlay_compatibility_hook": false,
         "overlay_methods": null,
         "overlay_warn": false,
-        "themes": [],
+        "themes": [
+            "Action"
+        ],
         "third_party_skus": [
             {
                 "distributor": "epic",
@@ -340775,6 +340807,10 @@
             {
                 "distributor": "xbox",
                 "id": "9NGG3143XJ73"
+            },
+            {
+                "distributor": "xbox",
+                "id": "9P56R5DVFWG8"
             }
         ],
         "content_classification": {
@@ -353740,7 +353776,9 @@
         "overlay_compatibility_hook": false,
         "overlay_methods": null,
         "overlay_warn": false,
-        "themes": [],
+        "themes": [
+            "Fantasy"
+        ],
         "third_party_skus": [
             {
                 "distributor": "google_play",
@@ -411658,7 +411696,8 @@
         "themes": [
             "Action",
             "Open world",
-            "Science fiction"
+            "Science fiction",
+            "Warfare"
         ],
         "third_party_skus": [
             {
@@ -451146,7 +451185,15 @@
                 "distributor": "steam",
                 "id": "2463800"
             }
-        ]
+        ],
+        "content_classification": {
+            "agency_ratings": {
+                "esrb": {
+                    "descriptors": [],
+                    "rating": 1
+                }
+            }
+        }
     },
     {
         "aliases": [],
@@ -452094,7 +452141,7 @@
             "agency_ratings": {
                 "esrb": {
                     "descriptors": [],
-                    "rating": 6
+                    "rating": 3
                 }
             }
         }
@@ -466456,6 +466503,7 @@
         "overlay_warn": false,
         "themes": [
             "Fantasy",
+            "Historical",
             "Survival"
         ],
         "third_party_skus": [
@@ -526681,7 +526729,7 @@
                 "type": 2
             }
         ],
-        "name": "LAN Party",
+        "name": "Hangout",
         "overlay": false,
         "overlay_compatibility_hook": false,
         "overlay_methods": null,
@@ -555532,7 +555580,9 @@
             "agency_ratings": {
                 "apple": {
                     "descriptors": [
-                        2
+                        2,
+                        28,
+                        29
                     ],
                     "rating": 4
                 },
@@ -791102,14 +791152,20 @@
         "content_classification": {
             "agency_ratings": {
                 "apple": {
-                    "descriptors": [],
+                    "descriptors": [
+                        1,
+                        3,
+                        7,
+                        15,
+                        29
+                    ],
                     "rating": 5
                 },
                 "esrb": {
                     "descriptors": [
-                        29,
+                        21,
                         3,
-                        21
+                        29
                     ],
                     "rating": 4
                 },
@@ -792330,7 +792386,12 @@
         "content_classification": {
             "agency_ratings": {
                 "apple": {
-                    "descriptors": [],
+                    "descriptors": [
+                        29,
+                        2,
+                        11,
+                        13
+                    ],
                     "rating": 4
                 },
                 "esrb": {
@@ -860855,6 +860916,7 @@
         "overlay_methods": null,
         "overlay_warn": false,
         "themes": [
+            "Horror",
             "Romance"
         ],
         "third_party_skus": [
@@ -867563,7 +867625,10 @@
         "overlay_compatibility_hook": false,
         "overlay_methods": null,
         "overlay_warn": false,
-        "themes": [],
+        "themes": [
+            "Business",
+            "Fantasy"
+        ],
         "third_party_skus": [
             {
                 "distributor": "steam",
@@ -889144,7 +889209,9 @@
         "overlay_compatibility_hook": false,
         "overlay_methods": null,
         "overlay_warn": false,
-        "themes": [],
+        "themes": [
+            "Action"
+        ],
         "third_party_skus": [
             {
                 "distributor": "steam",
@@ -894464,14 +894531,17 @@
         "cover_image_hash": null,
         "executables": [],
         "hook": true,
-        "icon_hash": null,
+        "icon_hash": "9ac442f3861c901525447a6a4a146a36",
         "id": "1582246495212540024",
         "name": "Pickle Factory",
         "overlay": false,
         "overlay_compatibility_hook": false,
         "overlay_methods": null,
         "overlay_warn": false,
-        "themes": [],
+        "themes": [
+            "Comedy",
+            "Open world"
+        ],
         "third_party_skus": [
             {
                 "distributor": "steam",
@@ -896502,33 +896572,45 @@
     },
     {
         "aliases": [],
-        "cover_image_hash": null,
+        "cover_image_hash": "1bd478339c5ce419655e816425283c6b",
         "executables": [],
         "hook": true,
-        "icon_hash": null,
+        "icon_hash": "fd23064b85e98aa9e7392f185353ef05",
         "id": "1585146130495316009",
-        "name": "Man and Dog",
+        "name": "Man and Dog: Small Game Hunt",
         "overlay": false,
         "overlay_compatibility_hook": false,
         "overlay_methods": null,
         "overlay_warn": false,
         "themes": [],
-        "third_party_skus": []
+        "third_party_skus": [
+            {
+                "distributor": "steam",
+                "id": "2794480"
+            }
+        ]
     },
     {
         "aliases": [],
-        "cover_image_hash": null,
+        "cover_image_hash": "b614f084a055cbcd333255d0529eadd3",
         "executables": [],
         "hook": true,
-        "icon_hash": null,
+        "icon_hash": "60021592ab48ec22ce4e9d388ac4a410",
         "id": "1585146160585121954",
         "name": "Naishitai: The parts I'm missing.",
         "overlay": false,
         "overlay_compatibility_hook": false,
         "overlay_methods": null,
         "overlay_warn": false,
-        "themes": [],
-        "third_party_skus": []
+        "themes": [
+            "Horror"
+        ],
+        "third_party_skus": [
+            {
+                "distributor": "steam",
+                "id": "4416070"
+            }
+        ]
     },
     {
         "aliases": [],
@@ -896554,10 +896636,10 @@
     },
     {
         "aliases": [],
-        "cover_image_hash": null,
+        "cover_image_hash": "2aef74e2a9228140f9d106ede397fd86",
         "executables": [],
         "hook": true,
-        "icon_hash": null,
+        "icon_hash": "2ce7e0e4321cc776b85660ac68ead2bb",
         "id": "1585146177878495262",
         "name": "Oh Apollo!",
         "overlay": false,
@@ -896565,22 +896647,35 @@
         "overlay_methods": null,
         "overlay_warn": false,
         "themes": [],
-        "third_party_skus": []
+        "third_party_skus": [
+            {
+                "distributor": "steam",
+                "id": "4406930"
+            }
+        ]
     },
     {
         "aliases": [],
-        "cover_image_hash": null,
+        "cover_image_hash": "785ca8f6d7d922f1c55d6643bbbb3fed",
         "executables": [],
         "hook": true,
-        "icon_hash": null,
+        "icon_hash": "ce8a3ef4b593d3775ffcc7048a2777e8",
         "id": "1585146190566129814",
         "name": "Hayaku! Island of Darkness",
         "overlay": false,
         "overlay_compatibility_hook": false,
         "overlay_methods": null,
         "overlay_warn": false,
-        "themes": [],
-        "third_party_skus": []
+        "themes": [
+            "Action",
+            "Fantasy"
+        ],
+        "third_party_skus": [
+            {
+                "distributor": "steam",
+                "id": "2402500"
+            }
+        ]
     },
     {
         "aliases": [],
@@ -896604,18 +896699,25 @@
     },
     {
         "aliases": [],
-        "cover_image_hash": null,
+        "cover_image_hash": "3e093aebe8f84d1dd64b32bf0dbdcd76",
         "executables": [],
         "hook": true,
-        "icon_hash": null,
+        "icon_hash": "6462b202a75ce273c9a220d199ca392f",
         "id": "1585146206357557268",
         "name": "Isekai Guardians",
         "overlay": false,
         "overlay_compatibility_hook": false,
         "overlay_methods": null,
         "overlay_warn": false,
-        "themes": [],
-        "third_party_skus": []
+        "themes": [
+            "Fantasy"
+        ],
+        "third_party_skus": [
+            {
+                "distributor": "steam",
+                "id": "4171130"
+            }
+        ]
     },
     {
         "aliases": [],
@@ -896708,7 +896810,7 @@
     },
     {
         "aliases": [],
-        "cover_image_hash": null,
+        "cover_image_hash": "c3aaca9b208e2a93dfea8588e4ea18da",
         "executables": [],
         "hook": true,
         "icon_hash": "d1cc2e9da557723fc76d2dcbc987c32c",
@@ -896748,7 +896850,7 @@
     },
     {
         "aliases": [],
-        "cover_image_hash": null,
+        "cover_image_hash": "08022704c88c1e18da0011ec2a5ba1a1",
         "executables": [],
         "hook": true,
         "icon_hash": "af5ba6bdaa5bbe3371eeed80dcc96be2",
@@ -896876,22 +896978,31 @@
     },
     {
         "aliases": [],
-        "cover_image_hash": null,
+        "cover_image_hash": "52b08733cba9926549106f5e25ec6358",
         "executables": [],
         "hook": true,
-        "icon_hash": null,
+        "icon_hash": "d2d86ebc14581eeb0f01c6ffa50e2aa9",
         "id": "1585146511010959460",
         "name": "A Sector Darkly",
         "overlay": false,
         "overlay_compatibility_hook": false,
         "overlay_methods": null,
         "overlay_warn": false,
-        "themes": [],
-        "third_party_skus": []
+        "themes": [
+            "Action",
+            "Open world",
+            "Science fiction"
+        ],
+        "third_party_skus": [
+            {
+                "distributor": "steam",
+                "id": "4941160"
+            }
+        ]
     },
     {
         "aliases": [],
-        "cover_image_hash": null,
+        "cover_image_hash": "c6c5e07975c99e0f0d1566c5a4ff2faa",
         "executables": [],
         "hook": true,
         "icon_hash": "18ddd88f73677bd40095daab195fd7f4",
@@ -897007,7 +897118,10 @@
         "overlay_compatibility_hook": false,
         "overlay_methods": null,
         "overlay_warn": false,
-        "themes": [],
+        "themes": [
+            "Comedy",
+            "Sandbox"
+        ],
         "third_party_skus": [
             {
                 "distributor": "steam",
@@ -897090,10 +897204,10 @@
     },
     {
         "aliases": [],
-        "cover_image_hash": null,
+        "cover_image_hash": "0b7c2b0118aaf3ca15a6aaf39309bf62",
         "executables": [],
         "hook": true,
-        "icon_hash": null,
+        "icon_hash": "710c3fb4fb75a105c108f9750200ac1f",
         "id": "1585146915496927264",
         "name": "Just Place It: Tidy Up the Cozy House",
         "overlay": false,
@@ -897101,14 +897215,19 @@
         "overlay_methods": null,
         "overlay_warn": false,
         "themes": [],
-        "third_party_skus": []
+        "third_party_skus": [
+            {
+                "distributor": "steam",
+                "id": "4984150"
+            }
+        ]
     },
     {
         "aliases": [],
-        "cover_image_hash": null,
+        "cover_image_hash": "a0ddcd663ad545689239805d0a62fa2c",
         "executables": [],
         "hook": true,
-        "icon_hash": null,
+        "icon_hash": "e3f011b2406b61fd792d2a94f7d848c0",
         "id": "1585146942575611955",
         "name": "University Architect",
         "overlay": false,
@@ -897116,7 +897235,12 @@
         "overlay_methods": null,
         "overlay_warn": false,
         "themes": [],
-        "third_party_skus": []
+        "third_party_skus": [
+            {
+                "distributor": "steam",
+                "id": "5467360"
+            }
+        ]
     },
     {
         "aliases": [],
@@ -897164,7 +897288,7 @@
     },
     {
         "aliases": [],
-        "cover_image_hash": null,
+        "cover_image_hash": "5955c8399095135c9c7f85ae1a1b6dac",
         "executables": [],
         "hook": true,
         "icon_hash": "62d06d1b3474540ca655806b715626d2",
@@ -897294,25 +897418,32 @@
     },
     {
         "aliases": [],
-        "cover_image_hash": null,
+        "cover_image_hash": "713ca298eedb6863382e3a39a40af636",
         "executables": [],
         "hook": true,
-        "icon_hash": null,
+        "icon_hash": "fb3f70d2d456dda889f3cbdf0998338a",
         "id": "1585147204966940785",
         "name": "Bowlo",
         "overlay": false,
         "overlay_compatibility_hook": false,
         "overlay_methods": null,
         "overlay_warn": false,
-        "themes": [],
-        "third_party_skus": []
+        "themes": [
+            "Action"
+        ],
+        "third_party_skus": [
+            {
+                "distributor": "steam",
+                "id": "5577110"
+            }
+        ]
     },
     {
         "aliases": [],
-        "cover_image_hash": null,
+        "cover_image_hash": "1ae184787f1b1ef9a9cb62aa90484015",
         "executables": [],
         "hook": true,
-        "icon_hash": null,
+        "icon_hash": "1bcabfdb7da03295e4a6582d63cbfbbe",
         "id": "1585147242166091836",
         "name": "Sergeant Simulator",
         "overlay": false,
@@ -897320,7 +897451,12 @@
         "overlay_methods": null,
         "overlay_warn": false,
         "themes": [],
-        "third_party_skus": []
+        "third_party_skus": [
+            {
+                "distributor": "steam",
+                "id": "5569970"
+            }
+        ]
     },
     {
         "aliases": [],
@@ -897455,10 +897591,10 @@
     },
     {
         "aliases": [],
-        "cover_image_hash": null,
+        "cover_image_hash": "c726b98c2ab7fb80096478aacdde5adc",
         "executables": [],
         "hook": true,
-        "icon_hash": null,
+        "icon_hash": "d106318549b06437d651f50468f8f38e",
         "id": "1585147450937581679",
         "name": "The Resilience Protocol",
         "overlay": false,
@@ -897466,7 +897602,12 @@
         "overlay_methods": null,
         "overlay_warn": false,
         "themes": [],
-        "third_party_skus": []
+        "third_party_skus": [
+            {
+                "distributor": "steam",
+                "id": "5606370"
+            }
+        ]
     },
     {
         "aliases": [],
@@ -897665,10 +897806,10 @@
     },
     {
         "aliases": [],
-        "cover_image_hash": null,
+        "cover_image_hash": "32b5dbe608611833d817ad5acedcbed1",
         "executables": [],
         "hook": true,
-        "icon_hash": null,
+        "icon_hash": "39d8699d97c704fbdc8e3290bcbf544e",
         "id": "1585147707603812422",
         "name": "Crusaders vs One Billion Demons",
         "overlay": false,
@@ -897676,7 +897817,12 @@
         "overlay_methods": null,
         "overlay_warn": false,
         "themes": [],
-        "third_party_skus": []
+        "third_party_skus": [
+            {
+                "distributor": "steam",
+                "id": "5704070"
+            }
+        ]
     },
     {
         "aliases": [],
@@ -897747,18 +897893,32 @@
     },
     {
         "aliases": [],
-        "cover_image_hash": null,
+        "cover_image_hash": "e768505cac509328486f4808160169c5",
         "executables": [],
         "hook": true,
-        "icon_hash": null,
+        "icon_hash": "b32d4c870cf7b6d2f4a974c63d1dde35",
         "id": "1585147784082882693",
-        "name": "Road Rash",
+        "name": "Road Rash: 30th Anniversary Edition",
         "overlay": false,
         "overlay_compatibility_hook": false,
         "overlay_methods": null,
         "overlay_warn": false,
-        "themes": [],
-        "third_party_skus": []
+        "themes": [
+            "Action"
+        ],
+        "third_party_skus": [],
+        "content_classification": {
+            "agency_ratings": {
+                "esrb": {
+                    "descriptors": [],
+                    "rating": 4
+                },
+                "pegi": {
+                    "descriptors": [],
+                    "rating": 4
+                }
+            }
+        }
     },
     {
         "aliases": [],
@@ -897897,5 +898057,196 @@
                 "id": "9PFT1X1XGKCN"
             }
         ]
+    },
+    {
+        "aliases": [],
+        "cover_image_hash": null,
+        "executables": [],
+        "hook": true,
+        "icon_hash": null,
+        "id": "1585507665885270197",
+        "name": "Titan Hunters",
+        "overlay": false,
+        "overlay_compatibility_hook": false,
+        "overlay_methods": null,
+        "overlay_warn": false,
+        "themes": [],
+        "third_party_skus": []
+    },
+    {
+        "aliases": [],
+        "cover_image_hash": null,
+        "executables": [],
+        "hook": true,
+        "icon_hash": null,
+        "id": "1585507716145741997",
+        "name": "The Long Mine",
+        "overlay": false,
+        "overlay_compatibility_hook": false,
+        "overlay_methods": null,
+        "overlay_warn": false,
+        "themes": [],
+        "third_party_skus": []
+    },
+    {
+        "aliases": [],
+        "cover_image_hash": null,
+        "executables": [],
+        "hook": true,
+        "icon_hash": null,
+        "id": "1585507728380395563",
+        "name": "Mansion of Oblivion",
+        "overlay": false,
+        "overlay_compatibility_hook": false,
+        "overlay_methods": null,
+        "overlay_warn": false,
+        "themes": [],
+        "third_party_skus": []
+    },
+    {
+        "aliases": [],
+        "cover_image_hash": null,
+        "executables": [],
+        "hook": true,
+        "icon_hash": null,
+        "id": "1585507788635775086",
+        "name": "Steel Aces",
+        "overlay": false,
+        "overlay_compatibility_hook": false,
+        "overlay_methods": null,
+        "overlay_warn": false,
+        "themes": [],
+        "third_party_skus": []
+    },
+    {
+        "aliases": [],
+        "cover_image_hash": null,
+        "executables": [],
+        "hook": true,
+        "icon_hash": null,
+        "id": "1585507839659745411",
+        "name": "Unknown Passenger 47",
+        "overlay": false,
+        "overlay_compatibility_hook": false,
+        "overlay_methods": null,
+        "overlay_warn": false,
+        "themes": [],
+        "third_party_skus": []
+    },
+    {
+        "aliases": [],
+        "cover_image_hash": null,
+        "executables": [],
+        "hook": true,
+        "icon_hash": null,
+        "id": "1585507856830959747",
+        "name": "Friendgeist",
+        "overlay": false,
+        "overlay_compatibility_hook": false,
+        "overlay_methods": null,
+        "overlay_warn": false,
+        "themes": [],
+        "third_party_skus": []
+    },
+    {
+        "aliases": [],
+        "content_classification": {
+            "agency_ratings": {
+                "esrb": {
+                    "descriptors": [
+                        29
+                    ],
+                    "rating": 3
+                }
+            }
+        },
+        "cover_image_hash": "ad71de265dd69bb133b0371b86900b53",
+        "executables": [],
+        "hook": true,
+        "icon_hash": "bff33bff27a7e7c79d9fc15fc2b6d4fb",
+        "id": "1585507859817566208",
+        "name": "OVERSPRAY",
+        "overlay": false,
+        "overlay_compatibility_hook": false,
+        "overlay_methods": null,
+        "overlay_warn": false,
+        "themes": [
+            "Action"
+        ],
+        "third_party_skus": [
+            {
+                "distributor": "epic",
+                "id": "5B8F84C02A5645C7BF4882A25B5074B8"
+            },
+            {
+                "distributor": "steam",
+                "id": "5601240"
+            }
+        ]
+    },
+    {
+        "aliases": [],
+        "cover_image_hash": null,
+        "executables": [],
+        "hook": true,
+        "icon_hash": null,
+        "id": "1585507874736578664",
+        "name": "Leaf Sorter Revolution",
+        "overlay": false,
+        "overlay_compatibility_hook": false,
+        "overlay_methods": null,
+        "overlay_warn": false,
+        "themes": [],
+        "third_party_skus": []
+    },
+    {
+        "aliases": [],
+        "cover_image_hash": null,
+        "executables": [],
+        "hook": true,
+        "icon_hash": null,
+        "id": "1585507882235986022",
+        "name": "Hallmoot: Manage Your Fief",
+        "overlay": false,
+        "overlay_compatibility_hook": false,
+        "overlay_methods": null,
+        "overlay_warn": false,
+        "themes": [],
+        "third_party_skus": []
+    },
+    {
+        "aliases": [],
+        "cover_image_hash": "6264b8f2c80fda30cbb0cca2de5f0d32",
+        "executables": [],
+        "hook": true,
+        "icon_hash": "310a0fdee96a5588032acc3f4ca6e4ff",
+        "id": "1585507894072188969",
+        "name": "Todo Crew",
+        "overlay": false,
+        "overlay_compatibility_hook": false,
+        "overlay_methods": null,
+        "overlay_warn": false,
+        "themes": [],
+        "third_party_skus": [
+            {
+                "distributor": "steam",
+                "id": "5641690"
+            }
+        ]
+    },
+    {
+        "aliases": [],
+        "cover_image_hash": null,
+        "executables": [],
+        "hook": true,
+        "icon_hash": null,
+        "id": "1585507905191420025",
+        "name": "DynoRacer: Racing & Car Tuning",
+        "overlay": false,
+        "overlay_compatibility_hook": false,
+        "overlay_methods": null,
+        "overlay_warn": false,
+        "themes": [],
+        "third_party_skus": []
     }
 ]
