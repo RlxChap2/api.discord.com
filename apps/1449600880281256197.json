@@ -1,7 +1,16 @@
 {
     "aliases": [],
     "content_classification": {
-        "agency_ratings": {}
+        "agency_ratings": {
+            "apple": {
+                "descriptors": [],
+                "rating": 4
+            },
+            "esrb": {
+                "descriptors": [],
+                "rating": 3
+            }
+        }
     },
     "cover_image_hash": "c8433ee59d53da1cefc0f94851083703",
     "executables": [],
@@ -17,6 +26,10 @@
         "Business"
     ],
     "third_party_skus": [
+        {
+            "distributor": "google_play",
+            "id": "com.tinybuild.restory"
+        },
         {
             "distributor": "steam",
             "id": "3812600"
